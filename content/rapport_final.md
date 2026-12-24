@@ -12,9 +12,11 @@ La question de recherche est la suivante : quels secteurs de Locarno présentent
 
 ### Géodonnées
 
-La variable à expliquer Y provient de la carte de ruissellement de l’OFEV. Cette variable distingue les cellules potentiellement concernées par le ruissellement (Y=1) des autres cellules (Y=0). L’OFEV précise que ces données n’ont pas été vérifiées sur le terrain et doivent être validées avant d’être utilisées pour planifier des mesures de protection. https://www.bafu.admin.ch/fr/ruissellement 
+La variable à expliquer Y provient de la carte de ruissellement de l’OFEV. Cette variable distingue les cellules potentiellement concernées par le ruissellement (Y=1) des autres cellules (Y=0). L’OFEV précise que ces données n’ont pas été vérifiées sur le terrain et doivent être validées avant d’être utilisées pour planifier des mesures de protection. https://www.bafu.admin.ch/fr/ruissellement.
+
 L’altitude a été extraite du modèle numérique de terrain swissALTI3D de swisstopo, utilisé avec une résolution de 2 m ; la pente a donc été calculée à partir de ce modèle. À partir de ce raster d’altitude, j’ai déterminé l’altitude et la pente moyenne pour chaque cellule de 100 m.
-https://www.swisstopo.admin.ch/en/height-model-swissalti3d 
+https://www.swisstopo.admin.ch/en/height-model-swissalti3d.
+
 La limite communale de Locarno provient de swissBOUNDARIES3D, fourni par swisstopo. La limite de Locarno sert à définir la zone d’étude.
 https://www.swisstopo.admin.ch/it/modello-del-territorio-swissboundaries3d 
 Ces données ont été téléchargées le 29 octobre 2026.
