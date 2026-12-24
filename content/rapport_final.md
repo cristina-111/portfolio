@@ -65,7 +65,7 @@ Cette analyse identifie des variations spatiales de la susceptibilité estimée 
 
 ## Annexe
 
-![Chaîne de pré-traitement dans le modeleur graphique de QGIS](img/chaine_pretraitement.png)
+![Chaîne de pré-traitement dans le modeleur graphique de QGIS](img/Screenshot%202026-12-24%20alle%2010.02.39.png)
 
 *Figure 4 — Chaîne de pré-traitement dans le modeleur graphique de QGIS.*
 
