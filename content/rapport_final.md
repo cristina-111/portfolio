@@ -18,7 +18,8 @@ L’altitude a été extraite du modèle numérique de terrain swissALTI3D de sw
 https://www.swisstopo.admin.ch/en/height-model-swissalti3d.
 
 La limite communale de Locarno provient de swissBOUNDARIES3D, fourni par swisstopo. La limite de Locarno sert à définir la zone d’étude.
-https://www.swisstopo.admin.ch/it/modello-del-territorio-swissboundaries3d 
+https://www.swisstopo.admin.ch/it/modello-del-territorio-swissboundaries3d.
+
 Ces données ont été téléchargées le 29 octobre 2026.
 
 ### Chaîne de pré-traitement
