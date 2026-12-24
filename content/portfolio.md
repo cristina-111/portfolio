@@ -11,10 +11,11 @@
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
 1. Préparer et traiter des données géospatiales dans QGIS.
-2. 
-3. 
-4. 
-5. 
+2. Automatiser une chaîne de prétraitement avec le modeleur graphique de QGIS.
+3. Extraire et combiner des variables topographiques à l’aide des statistiques zonales.
+4. Ajuster et évaluer une régression logistique avec Python.
+5. Cartographier des prédictions et leur incertitude.
+
 
 ---
 
