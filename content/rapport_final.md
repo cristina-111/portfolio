@@ -50,6 +50,7 @@ La résolution de la grille est 100m. les cartes généralisent dont les résult
 [Figure 2 — Carte de l’incertitude des prédictions (PDF)](img/carte_incertitude.pdf)
 
 ![Figure 3 — Analyse exploratoire de Y, de l’altitude moyenne et de la pente moyenne](img/analyse_exploratoire.png) 
+*Figure 3 — Analyse exploratoire de la variable Y, de l’altitude moyenne et de la pente moyenne.*
 
 
 ## 2.4 Données et métadonnées
