@@ -57,7 +57,7 @@ La résolution de la grille est 100m. les cartes généralisent dont les résult
 
 Le projet empaqueté est disponible ici : 
 
-Le projet comprendra le GeoPackage, les rasters nécessaires, le notebook python, le README, le projet QGIS et le modèle .model3. Les couches sont organisées dans les groupes source, temp, input et results. Les métadonnées doivent préciser, pour chaque couche, son titre, producteur, date, système de cordonnées, résolution, source et son rôle dans l’analyse. 
+Le projet comprend le GeoPackage, les rasters nécessaires, le notebook python, le README, le projet QGIS et le modèle .model3. Les couches sont organisées dans les groupes source, temp, input et results. Les métadonnées doivent préciser, pour chaque couche, son titre, producteur, date, système de cordonnées, résolution, source et son rôle dans l’analyse. 
 
 ## Conclusion
 
