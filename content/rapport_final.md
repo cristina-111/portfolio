@@ -45,11 +45,12 @@ La résolution de la grille est 100m. les cartes généralisent dont les résult
 
 ### Figures
 
-![Figure 1 — Indice de susceptibilité estimé au ruissellement de surface à Locarno](URL_DE_L_IMAGE_1)
+[Figure 1 — Carte de susceptibilité au ruissellement à Locarno (PDF)](img/carte_susceptibilite.pdf)
 
-![Figure 2 — Largeur de l’intervalle bootstrap à 95 % des prédictions du modèle](URL_DE_L_IMAGE_2)
+[Figure 2 — Carte de l’incertitude des prédictions (PDF)](img/carte_incertitude.pdf)
 
-![Figure 3 — Analyse exploratoire de Y, de l’altitude moyenne et de la pente moyenne](URL_DE_L_IMAGE_3)
+![Figure 3 — Analyse exploratoire de Y, de l’altitude moyenne et de la pente moyenne](img/analyse_exploratoire.png) 
+
 
 ## 2.4 Données et métadonnées
 
