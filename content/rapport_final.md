@@ -55,7 +55,7 @@ La résolution de la grille est 100m. les cartes généralisent dont les résult
 
 ## 2.4 Données et métadonnées
 
-Le projet empaqueté est disponible ici : 
+Le projet empaqueté est disponible ici : https://unils-my.sharepoint.com/:u:/r/personal/cristina_bortolotti_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcristina%5Fbortolotti%5Funil%5Fch%2FDocuments%2FBortolotti%5FCristina%5Fprojet%2Ezip&parent=%2Fpersonal%2Fcristina%5Fbortolotti%5Funil%5Fch%2FDocuments&share=cQowaULaVBneTaey6QTmEOHPEgUD0%5FahjSuIW%5FkB9J%2DzJHpKcA 
 
 Le projet comprend le GeoPackage, les rasters nécessaires, le notebook python, le README, le projet QGIS et le modèle .model3. Les couches sont organisées dans les groupes source, temp, input et results. Les métadonnées doivent préciser, pour chaque couche, son titre, producteur, date, système de cordonnées, résolution, source et son rôle dans l’analyse. 
 
